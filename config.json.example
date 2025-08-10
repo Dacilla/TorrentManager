@@ -1,0 +1,23 @@
+{
+  "connections": {
+    "Example Server": {
+      "host": "192.168.1.100",
+      "port": "8080",
+      "username": "your_username",
+      "password": "your_password", 
+      "use_https": false
+    }
+  },
+  "settings": {
+    "dry_run_default": true,
+    "confirmation_dialogs": true,
+    "log_level": "INFO",
+    "auto_save": true,
+    "download_paths": [
+      "/path/to/downloads"
+    ],
+    "tags": {
+      "no_hardlinks": "no-hardlinks"
+    }
+  }
+}
